@@ -4,6 +4,7 @@ venv/
 # Dataset (ไฟล์ใหญ่เกินไปสำหรับ GitHub)
 train/
 valid/
+test/
 
 # Model weights และผลการเทรน
 runs/
